@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rust-lang/miri/master/miri-sticker.png" width="180" alt="Corro, the Unsafe Rusturchin, drinking from a juice bottle labeled 'Miri - 100% safe'">
-
-# Hey, I'm Krzysztof Łukasik 👋
+# Krzysztof Łukasik
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=DEA584&center=true&vCenter=true&width=520&lines=Bachelor+Thesis+in+progress;Making+Miri+support+Process+Spawning)](https://github.com/rust-lang/miri)
+
+<img src="https://raw.githubusercontent.com/rust-lang/miri/master/miri-sticker.png" width="180" alt="Corro, the Unsafe Rusturchin, drinking from a juice bottle labeled 'Miri - 100% safe'">
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)&nbsp;&nbsp;
 ![Miri](https://img.shields.io/badge/Miri-contributor-DEA584?style=for-the-badge)&nbsp;&nbsp;
